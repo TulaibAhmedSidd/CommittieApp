@@ -1,6 +1,6 @@
 # CommittieApp — Codebase knowledge (updated 2026-10-06, after the revamp)
 
-Rules: `AGENTS.md`. Design: `docs/DESIGN_SYSTEM.md`. Daily logs: `YYYY-MM-DD/`. This is a separate project from OfficeBite.
+Rules: `AI_RULES.md` (all agents; `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` point to it). Design: `docs/DESIGN_SYSTEM.md` + `docs/UI_UX_GUIDELINES.md`. Also in `docs/`: `ARCHITECTURE.md`, `API_AND_DATABASE.md`, `SECURITY_AND_PERMISSIONS.md`, `AI_WORKFLOW.md`, `FEATURE_CHECKLIST.md`, `PROJECT_DECISIONS.md`. Daily logs: `YYYY-MM-DD/`. This is a separate project from OfficeBite.
 
 ## What it is
 A family "BC" (committee / ROSCA) app for Pakistan. Each month one member gets the pot; that receiver does not pay in their own month.

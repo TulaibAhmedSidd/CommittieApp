@@ -3,6 +3,8 @@
 Goal: an elder who has never used the app can open it and **create a BC, add family members, and record this month's payments without help.**
 Every screen must pass that test.
 
+This file is the design authority. Exact token values, class names and component behavior are in `docs/UI_UX_GUIDELINES.md`. Rules for all agents: `AI_RULES.md`.
+
 ## 1. Principles
 
 | # | Principle | In practice |
